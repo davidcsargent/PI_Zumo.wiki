@@ -1,2 +1,2 @@
 # Welcome to the PI_Zumo wiki!
-This is my first robotics project which I am going to use a Raspberry Pi Zero W and a Pololu Zumo chassis to make a basic tracked robot. I will control this using a wireless keyboard.
+This is my **first** robotics project which I am going to use a Raspberry Pi Zero W and a Pololu Zumo chassis to make a basic tracked robot. I will control this using a wireless keyboard.
