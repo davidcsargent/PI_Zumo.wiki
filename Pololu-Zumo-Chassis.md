@@ -1,0 +1,1 @@
+The Pololu Zumo Chassis can be purchased from [Pimoroni](https://shop.pimoroni.com/products/zumo-chassis-kit-no-motors). Pololu's own user guide for building the chassis can be found on their [website](https://www.pololu.com/docs/0J54).
